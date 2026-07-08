@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>إلى أمنية ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Tahoma, sans-serif;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    background:linear-gradient(135deg,#ffb6c1,#ffe4ec);
+    overflow:hidden;
+}
+
+.card{
+    width:90%;
+    max-width:700px;
+    background:#fff;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+    animation:fade 1.5s;
+}
+
+h1{
+    color:#e91e63;
+    margin-bottom:25px;
+}
+
+p{
+    color:#444;
+    font-size:22px;
+    line-height:2;
+}
+
+.heart{
+    position:fixed;
+    color:#ff4d6d;
+    font-size:22px;
+    animation:float 8s linear infinite;
+}
+
+@keyframes fade{
+    from{opacity:0;transform:translateY(20px);}
+    to{opacity:1;transform:translateY(0);}
+}
+
+@keyframes float{
+    from{
+        transform:translateY(100vh);
+        opacity:0;
+    }
+    to{
+        transform:translateY(-120px);
+        opacity:1;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+<h1>إلى أمنية ❤️</h1>
+
+<p>
+مبسوط جدًا إني عرفتك.<br><br>
+
+صحيح الفترة اللي عرفتك فيها كانت قصيرة، لكن عرفت عنك حاجات كتيرة، وكل يوم بحس إني عاوز أعرفك أكثر.<br><br>
+
+أتمنى تكون دي مجرد بداية، ولو وافقتِ نتعرف على بعض أكثر ونطلع ديت بسيط، أكيد حأكون سعيد جدًا، لأن في حاجات كتيرة نفسي أعرفها عنك وأشاركك فيها.<br><br>
+
+أتمنى تقبلي رسالتي، وأتمنى أشوف ابتسامتك قريب. ❤️
+</p>
+</div>
+
+<script>
+for(let i=0;i<25;i++){
+    let heart=document.createElement("div");
+    heart.className="heart";
+    heart.innerHTML="❤";
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.animationDuration=(5+Math.random()*5)+"s";
+    heart.style.fontSize=(15+Math.random()*20)+"px";
+    document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
